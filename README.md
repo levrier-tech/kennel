@@ -1,4 +1,4 @@
-# Lévrier Tech `.dev`
+# Lévrier Tech `kennel`
 
 Dev workspace orchestrator for the [Lévrier Tech](https://levrier.tech/) organization.
 
@@ -15,13 +15,13 @@ Dev workspace orchestrator for the [Lévrier Tech](https://levrier.tech/) organi
 
 ```bash
 mkdir levrier-tech && cd levrier-tech
-gh repo clone levrier-tech/.dev
+gh repo clone levrier-tech/kennel
 gh repo clone levrier-tech/.github
 gh repo clone levrier-tech/brigid
-code .dev/levrier-tech.code-workspace
+code kennel/levrier-tech.code-workspace
 ```
 
-Or open `.dev` in VS Code and **Reopen in Container** — missing repos are cloned automatically.
+Or open `kennel` in VS Code and **Reopen in Container** — missing repos are cloned automatically.
 
 ## Host setup
 
