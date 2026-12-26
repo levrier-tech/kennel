@@ -66,7 +66,10 @@ and on GitHub Codespaces, which only ever checks out the one repo you launch the
 | --- | --- | --- |
 | `/workspaces/kennel` | `levrier-tech/kennel` | Orchestration workspace + unified DevContainer + canonical agent rules |
 | `/workspaces/.github` | `levrier-tech/.github` | Org-wide GitHub config (community files, templates, profile) |
-| `/workspaces/brigid` | `levrier-tech/brigid` | Main project repository |
+| `/workspaces/site` | `levrier-tech/site` | Public website, [levrier.tech](https://levrier.tech/) |
+| `/workspaces/starting-box` | `levrier-tech/starting-box` | Public distribution: the installer and everything that runs on a machine hosting Lévrier |
+
+Private repositories are cloned next to these, and are not listed here: this repository is public.
 
 ## Devcontainer — available tools
 

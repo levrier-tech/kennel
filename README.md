@@ -17,7 +17,8 @@ Dev workspace orchestrator for the [Lévrier Tech](https://levrier.tech/) organi
 mkdir levrier-tech && cd levrier-tech
 gh repo clone levrier-tech/kennel
 gh repo clone levrier-tech/.github
-gh repo clone levrier-tech/brigid
+gh repo clone levrier-tech/site
+gh repo clone levrier-tech/starting-box
 code kennel/levrier-tech.code-workspace
 ```
 

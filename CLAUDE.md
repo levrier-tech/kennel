@@ -18,7 +18,10 @@ could destroy the underlying Docker volumes.
 | ---- | ---- | ---- |
 | `/workspaces/kennel` | `kennel` | Orchestration workspace + unified DevContainer + canonical agent rules |
 | `/workspaces/.github` | `.github` | Org-wide GitHub config (community files, templates, profile) |
-| `/workspaces/brigid` | `brigid` | Main project repository |
+| `/workspaces/site` | `site` | Public website, [levrier.tech](https://levrier.tech/) |
+| `/workspaces/starting-box` | `starting-box` | Public distribution: the installer and everything that runs on a machine hosting Lévrier |
+
+Private repositories are cloned next to these, and are not listed here: this repository is public.
 
 ## Common gotchas
 
